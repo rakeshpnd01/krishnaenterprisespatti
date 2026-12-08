@@ -1,1 +1,283 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#142d82">
+  <meta name="description" content="KRISHNA ENTERPRISES, your trusted mobile phone and electronics shop in Karela Bazar, Patti, Uttar Pradesh.">
+  <title>KRISHNA ENTERPRISES | Patti</title>
+  <style>
+    :root {
+      --navy: #142d82;
+      --blue: #eaf2ff;
+      --gold: #b58a2a;
+      --ink: #202b40;
+      --muted: #667085;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.65;
+    }
+    a { text-decoration: none; }
+    .container { width: min(1080px, 90%); margin: auto; }
+    header {
+      background: white;
+      border-bottom: 1px solid #e8edf5;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav {
+      min-height: 72px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .brand { color: var(--navy); font-weight: 800; letter-spacing: .5px; }
+    .brand small { display: block; color: var(--gold); font-size: 11px; letter-spacing: 2px; }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 20px; }
+    .navlinks a { color: var(--ink); font-size: 14px; font-weight: 600; }
+    .navlinks a:hover { color: var(--navy); }
+    .hero {
+      background: linear-gradient(120deg, #edf4ff, #fff 75%);
+      padding: 76px 0;
+    }
+    .hero-content { max-width: 720px; }
+    .eyebrow {
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 2px;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+    h1 { color: var(--navy); font-size: clamp(34px, 6vw, 56px); line-height: 1.12; margin: 14px 0; }
+    h2 { color: var(--navy); font-size: 29px; margin: 0 0 14px; }
+    .lead { font-size: 18px; color: #4b5870; max-width: 650px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: .2s;
+    }
+    .primary { background: var(--navy); color: white; }
+    .primary:hover { background: #0d205f; }
+    .secondary { border: 1px solid var(--navy); color: var(--navy); background: white; }
+    section { padding: 65px 0; }
+    .soft { background: #f5f8ff; }
+    .section-intro { color: var(--muted); max-width: 650px; margin-bottom: 28px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e7edf6;
+      border-radius: 12px;
+      padding: 23px;
+    }
+    .card h3 { color: var(--navy); margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .symbol { font-size: 25px; margin-bottom: 12px; }
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      align-items: start;
+    }
+    .info-panel {
+      background: white;
+      border: 1px solid #e7edf6;
+      border-radius: 12px;
+      padding: 25px;
+    }
+    .info-panel p { color: var(--muted); }
+    .contact-line { margin: 12px 0; }
+    .contact-line strong { color: var(--navy); }
+    .map-panel {
+      background: #edf4ff;
+      border: 1px solid #dce7f8;
+      border-radius: 12px;
+      padding: 28px;
+    }
+    footer { background: #10245f; color: white; padding: 30px 0; }
+    footer p { margin: 5px 0; font-size: 13px; color: #dbe5ff; }
+    footer a { color: white; }
+    .footer-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .gold { color: #e5c477; }
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      .navlinks { gap: 12px; }
+      .hero { padding: 55px 0; }
+      section { padding: 48px 0; }
+      .cards, .info-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <a class="brand" href="#home">
+      KRISHNA ENTERPRISES
+      <small>HAR ZAROORAT, EK BHAROSA.</small>
+    </a>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#services">What We Offer</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="eyebrow">Welcome to Krishna Enterprises</div>
+      <h1>Technology for your everyday needs.</h1>
+      <p class="lead">
+        Your local destination for smartphones, mobile accessories,
+        audio products and useful electronic gadgets in Patti.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="tel:9930674906">Call Our Shop</a>
+        <a class="btn secondary" href="https://share.google/ypMdMhe58bVu4Yvh1" target="_blank" rel="noopener">Get Directions</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="eyebrow">About Us</div>
+      <h2>A local shop you can connect with.</h2>
+      <p class="section-intro">
+        KRISHNA ENTERPRISES is a mobile phone and electronics shop
+        located at Karela Bazar, Patti. We help customers explore
+        smartphones, accessories and everyday technology products.
+        Visit us for product enquiries and assistance.
+      </p>
+    </div>
+  </section>
+
+  <section class="soft" id="services">
+    <div class="container">
+      <div class="eyebrow">What We Offer</div>
+      <h2>Explore our store</h2>
+      <p class="section-intro">A selection of products and services for your everyday technology needs.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="symbol">📱</div>
+          <h3>Smartphones</h3>
+          <p>Explore smartphone options and get help with your product enquiries.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">🎧</div>
+          <h3>Mobile Accessories</h3>
+          <p>Accessories and useful add-ons for your mobile devices.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">🔊</div>
+          <h3>Speakers & Audio</h3>
+          <p>Explore speakers and audio products for your entertainment needs.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">⌚</div>
+          <h3>Smart Gadgets</h3>
+          <p>Discover useful gadgets and electronic products.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">🤝</div>
+          <h3>Customer Assistance</h3>
+          <p>Get help with product information and general enquiries.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">💳</div>
+          <h3>Finance Enquiries</h3>
+          <p>Ask us about available finance options, subject to lender terms and eligibility.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="container">
+      <div class="eyebrow">Customer Feedback</div>
+      <h2>Your experience matters.</h2>
+      <p class="section-intro">
+        Visited our shop? We welcome honest feedback about your actual experience.
+        Your review helps other customers learn about our store.
+      </p>
+      <a class="btn primary" href="https://g.page/r/CRSy5Jf8z-eyEBI/review" target="_blank" rel="noopener">
+        Write a Google Review
+      </a>
+    </div>
+  </section>
+
+  <section class="soft" id="visit">
+    <div class="container info-grid">
+      <div>
+        <div class="eyebrow">Find Our Store</div>
+        <h2>Visit Krishna Enterprises</h2>
+        <p class="section-intro">
+          We look forward to welcoming you. Use the map link to find our shop.
+        </p>
+        <div class="map-panel">
+          <h3>📍 Our Address</h3>
+          <p>
+            Karela Bazar, A.A. Electronic & Furniture,<br>
+            Near PNB Bank, Patti–Kohdaur Road,<br>
+            Patti, Uttar Pradesh – 230135, India
+          </p>
+          <a class="btn primary" href="https://share.google/ypMdMhe58bVu4Yvh1" target="_blank" rel="noopener">Open Google Maps</a>
+        </div>
+      </div>
+      <div class="info-panel">
+        <div class="eyebrow">Get in Touch</div>
+        <h2>We're here to help.</h2>
+        <p>Contact our shop for general enquiries and product information.</p>
+        <div class="contact-line"><strong>Phone:</strong><br>
+          <a href="tel:9930674906">9930674906</a><br>
+          <a href="tel:9016180476">9016180476</a>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/919930674906" target="_blank" rel="noopener">WhatsApp Us</a>
+          <a class="btn secondary" href="tel:9930674906">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="container footer-row">
+    <div>
+      <strong>KRISHNA ENTERPRISES</strong>
+      <p class="gold">Har Zaroorat, Ek Bharosa.</p>
+      <p>Karela Bazar, Patti, Uttar Pradesh – 230135, India</p>
+    </div>
+    <div>
+      <p><a href="tel:9930674906">9930674906</a> | <a href="tel:9016180476">9016180476</a></p>
+      <p>© <span id="year"></span> KRISHNA ENTERPRISES. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
+
